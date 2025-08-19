@@ -1,0 +1,27 @@
+
+
+ {%extends "base.html"%}
+
+{% block extra_style %} 
+
+ <link rel="stylesheet" href="{{url_for('static',filename='css/register.css')}}">
+
+{% endblock %}
+
+
+ {% block content %}
+<div class="register-container">
+<form method="POST" action="{{url_for('auth.register')}}">
+    {{ form.hidden_tag() }}
+    {{ form.username.label }}
+    {{ form.username(id="username", placeholder="Enter your username") }}
+    {{ form.email.label}}
+    {{ form.email(id="email",placeholder="Enter your email address")}}
+    {{ form.password.label }}
+    {{ form.password(id="password", placeholder="Enter your password") }}
+    {{ form.submit(id="register-btn") }}
+</form>
+  <h6><a href="{{url_for('auth.login')}}">Already have account? Sign in</a></h6>
+</div> 
+
+{% endblock %} 

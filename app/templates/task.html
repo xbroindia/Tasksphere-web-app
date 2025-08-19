@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block extra_style %}
+<link rel="stylesheet" href="{{url_for('static',filename='css/task.css')}}">
+{% endblock %}
+
+{% block content %}
+
+<div class="tasks-container">
+    <form method="POST" action="{{url_for('tasks.task_page')}}">
+    {{form.title.label}}
+    {{form.title}}
+    {{form.description.label}}
+    {{form.description}}
+    {{form.submit}}
+</form>
+
+<div class="task_view">
+    <h2>Task List</h2>
+    <div class="task-container">
+     {% for tsk in task %}
+    <div class="task-view-content">    
+      <strong>{{tsk.title}}</strong>
+      <br>
+      <span>{{tsk.description}}</span>
+    </div>
+      <div class="task-actions">
+            <a class="delete-btn" title="Delete Task" href="{{url_for('tasks.delete_task',task_id=tsk.id)}}">Delete</a>
+            <a class="status-btn" title="View Status" href="{{url_for('tasks.status',task_id=tsk.id)}}">{{tsk.status}}</a>
+        </div>
+    {% endfor %}
+    </div>
+     <a href="{{url_for('auth.logout')}}" class="logout-btn">logout</a>
+</div>
+
+</div>
+
+{% endblock %}

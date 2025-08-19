@@ -1,0 +1,133 @@
+.register-container {
+    max-width: 400px;
+    width: 100%;
+    background: #fff;
+    padding: 40px 32px 32px 32px;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(25, 118, 210, 0.12), 0 1.5px 6px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    margin-block:50px;
+    margin-inline: auto;
+}
+
+.register-container h2 {
+    text-align: center;
+    margin-bottom: 26px;
+    color: #1976d2;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+label {
+    font-size: 1rem;
+    color: #1976d2;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 12px 14px;
+    border: 1.5px solid #bbdefb;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f5faff;
+    transition: all ease 1s;
+    box-shadow: 0 1px 4px rgba(25, 118, 210, 0.04);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #1976d2;
+    outline: none;
+    background: #fff;
+}
+
+input[type="submit"] {
+    margin-top: 10px;
+    padding: 13px 0;
+    background: linear-gradient(90deg, #1976d2 60%, #64b5f6 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.08rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(25, 118, 210, 0.09);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(90deg, #1565c0 60%, #42a5f5 100%);
+    box-shadow: 0 4px 16px rgba(25, 118, 210, 0.15);
+}
+
+.form-error {
+    color: #d32f2f;
+    font-size: 0.95rem;
+    margin-top: -8px;
+    margin-bottom: 6px;
+    text-align: left;
+}
+
+
+.login-container h6{
+    font-size: 2rem;
+    color: #2563eb;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* Responsive styles */
+@media (max-width: 600px) {
+    .register-container {
+        max-width: 300px;
+        padding: 28px 8vw 24px 8vw;
+        border-radius: 12px;
+        margin-block: 24px;
+    }
+    .register-container h2 {
+        font-size: 1.3rem;
+        margin-bottom: 18px;
+    }
+    form {
+        gap: 12px;
+    }
+    label {
+        font-size: 0.98rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        font-size: 0.98rem;
+        padding: 10px 10px;
+    }
+    input[type="submit"] {
+        font-size: 1rem;
+        padding: 11px 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .register-container {
+        padding: 16px 2vw 16px 2vw;
+        border-radius: 8px;
+    }
+    .register-container h2 {
+        font-size: 1.1rem;
+    }
+}

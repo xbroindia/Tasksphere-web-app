@@ -1,0 +1,89 @@
+/* login.css */
+/* Theme: Match register form (modern, clean, blue accent) */
+/* Only use .login-container, no other classes */
+
+.login-container {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 60, 120, 0.08);
+    width: 100%;
+    max-width: 360px;
+    margin-inline: auto;
+    margin-block: 50px;
+    box-sizing: border-box;
+}
+
+.login-container h2,
+.login-container h6 {
+    font-size: 2rem;
+    color: #2563eb;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.login-container h6 {
+    cursor: pointer;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+    background: #f9fafb;
+    box-sizing: border-box;
+}
+
+.login-container input[type="text"]:focus,
+.login-container input[type="password"]:focus {
+    border-color: #2563eb;
+    outline: none;
+    background: #fff;
+}
+
+.login-container input[type="submit"] {
+    width: 100%;
+    padding: 0.75rem;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-container input[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+.login-container .links,
+.login-container a {
+    display: block;
+    margin-top: 1.25rem;
+    text-align: center;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 0.98rem;
+    transition: text-decoration 0.2s;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
+
+
