@@ -8,12 +8,18 @@
 
 <div class="login-container">
 <h2>Login</h2>
-<form method="POST" action="{{url_for('auth.login')}}">
+<form method="POST" action="{{url_for('auth.login')}}" novalidate>
      {{form.hidden_tag()}}  
      {{form.username_email.label}}
      {{form.username_email(id="username_email", placeholder="Username or Email")}}
+     {% for error in form.username_email.errors %}
+      <div class="error">{{error}}/div>
+     {% endfor %}
      {{form.password.label}}
      {{form.password(id="password", placeholder="Password")}}
+      {% for error in form.password.errors %}
+      <div class="error">{{error}}</div>
+     {% endfor %}
      {{form.submit}}
 </form>
       <h6><a href="{{url_for('auth.register')}}">Dont have account? Sign up</a></h6>

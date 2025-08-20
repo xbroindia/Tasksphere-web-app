@@ -81,6 +81,43 @@ nav h1 {
     margin: 0 auto;
     padding: 16px 32px;
 }
+/* Flash Messages */
+.flash-message {
+    padding: 16px 24px;
+    margin: 18px 0;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(60,72,100,0.08);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: opacity 0.3s;
+}
+
+.flash-success {
+    background: #e6f9ec;
+    color: #15803d;
+    border-left: 5px solid #22c55e;
+}
+
+.flash-danger {
+    background: #fef2f2;
+    color: #b91c1c;
+    border-left: 5px solid #ef4444;
+}
+
+.flash-warning {
+    background: #fff7ed;
+    color: #b45309;
+    border-left: 5px solid #f59e42;
+}
+
+.flash-info {
+    background: #eff6ff;
+    color: #2563eb;
+    border-left: 5px solid #3b82f6;
+}
 
 @media (max-width: 900px) {
     .main-title {

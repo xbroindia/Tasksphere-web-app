@@ -16,8 +16,20 @@
         <h1 class="main-title">TaskSphere</h1> 
         <a href="{{url_for('auth.login')}}" class="nav-btn">Get Started</a>  
     </nav>
+    {%with messages=get_flashed_messages(with_categories=true)%}
+    {% if messages %}
+    {%for category,message in messages%}
+    <div class="flash-message">
+    <div class="flash-{{category}}">
+     {{message}}
+    </div>
+    </div>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
     {% block content %}
     {% endblock %}
+
 
 <footer class="footer">
     <div class="footer-content">
